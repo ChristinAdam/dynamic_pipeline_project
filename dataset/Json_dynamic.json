@@ -1,10 +1,6 @@
 {
 	"name": "Json_dynamic",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "datalake",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"containers": {
 				"type": "string"
