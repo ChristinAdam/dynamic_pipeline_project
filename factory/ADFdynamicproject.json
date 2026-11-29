@@ -1,0 +1,16 @@
+{
+	"name": "ADFdynamicproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0bd7c3e8-ec61-47ec-aa47-2af0d5e27182",
+		"tenantId": "6bf87999-97e3-421a-81a5-0aa8f4d47d59"
+	}
+}
