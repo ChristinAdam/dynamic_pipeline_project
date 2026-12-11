@@ -162,7 +162,7 @@
 							"userProperties": [],
 							"typeProperties": {
 								"expression": {
-									"value": "@greater(activity('sqlToDataLake').output.dataRead,0 )",
+									"value": "@greater(activity('sqlToDataLake').output.rowsCopied, 0)",
 									"type": "Expression"
 								},
 								"ifFalseActivities": [
@@ -185,7 +185,7 @@
 												"parameters": {
 													"container": "bronze",
 													"folder": {
-														"value": "@{item().table}_cdc",
+														"value": "@{item().table}",
 														"type": "Expression"
 													},
 													"file": {
